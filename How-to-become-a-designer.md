@@ -1,5 +1,3 @@
-# DESIGNER
-
 Its very easy to become a designer. All you need to do is 
 
 STEPS:
